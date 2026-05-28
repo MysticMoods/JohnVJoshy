@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John V Joshy — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="custom-cursor-dot" id="customCursorDot"></div>
+
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-ring"></div>
+            <div class="preloader-ring preloader-ring-2"></div>
+            <span>JVJ</span>
+        </div>
+        <p class="preloader-text">Loading something special...</p>
+    </div>
+
+    <header id="header">
+        <nav class="navbar">
+            <a href="#hero" class="nav-logo"><span class="logo-bracket">&lt;</span>JVJ<span class="logo-bracket">/&gt;</span></a>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><i class="fas fa-moon" id="themeIcon"></i></button>
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="#hero" class="nav-link active" data-section="hero"><span class="nav-link-num">01.</span>Home</a></li>
+                    <li><a href="#about" class="nav-link" data-section="about"><span class="nav-link-num">02.</span>About</a></li>
+                    <li><a href="#achievements" class="nav-link" data-section="achievements"><span class="nav-link-num">03.</span>Achievements</a></li>
+                    <li><a href="#skills" class="nav-link" data-section="skills"><span class="nav-link-num">04.</span>Skills</a></li>
+                    <li><a href="#timeline" class="nav-link" data-section="timeline"><span class="nav-link-num">05.</span>Journey</a></li>
+                    <li><a href="#gallery" class="nav-link" data-section="gallery"><span class="nav-link-num">06.</span>Gallery</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact"><span class="nav-link-num">07.</span>Contact</a></li>
+                </ul>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
+        </nav>
+        <div class="scroll-progress" id="scrollProgress"></div>
+    </header>
+
+    <section id="hero" class="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="aurora"><div class="aurora-beam"></div><div class="aurora-beam"></div><div class="aurora-beam"></div></div>
+        <div class="floating-shapes"><div class="shape shape-1"></div><div class="shape shape-2"></div><div class="shape shape-3"></div><div class="shape shape-4"></div></div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up"><span class="badge-dot"></span> 🎓 Holy Grace Academy, Mala </div>
+            <h1 class="hero-title reveal-up">
+                <span class="hero-greeting">Hi, I'm</span>
+                <span class="name-wrapper"><span class="gradient-text animated-gradient">John V Joshy</span></span>
+            </h1>
+            <p class="hero-subtitle reveal-up"><span id="typed-text"></span><span class="typed-cursor">|</span></p>
+            <p class="hero-desc reveal-up">A passionate young achiever, startup founder, and certified tech enthusiast. Beyond academics, I win digital fests, compete in rifle shooting & karate, and build the future with Pyraxis.</p>
+            <div class="hero-cta reveal-up">
+                <a href="#achievements" class="btn btn-primary magnetic"><span>View Achievements</span><i class="fas fa-arrow-down"></i></a>
+                <a href="#contact" class="btn btn-outline magnetic"><span>Get In Touch</span><i class="fas fa-paper-plane"></i></a>
+            </div>
+            <div class="hero-stats reveal-up">
+                <div class="stat glass-card"><span class="stat-number" data-target="5">0</span><span class="stat-plus">+</span><span class="stat-label">Awards</span></div>
+                <div class="stat glass-card"><span class="stat-number" data-target="2">0</span><span class="stat-plus"></span><span class="stat-label">Certifications</span></div>
+                <div class="stat glass-card"><span class="stat-number" data-target="1">0</span><span class="stat-plus"></span><span class="stat-label">Startup Founded</span></div>
+            </div>
+        </div>
+        <div class="scroll-indicator"><div class="mouse"><div class="wheel"></div></div><span>Scroll Down</span></div>
+    </section>
+
+    <div class="marquee-ribbon">
+        <div class="marquee-content">
+            <span>✦ Startup Founder</span><span>✦ Digital Fest Champion</span><span>✦ Rifle Shooter</span><span>✦ Karate Competitor</span><span>✦ AI/ML Certified</span><span>✦ Pyraxis CEO</span><span>✦ Tech Innovator</span><span>✦ National Participant</span><span>✦ Leader</span>
+            <span>✦ Startup Founder</span><span>✦ Digital Fest Champion</span><span>✦ Rifle Shooter</span><span>✦ Karate Competitor</span><span>✦ AI/ML Certified</span><span>✦ Pyraxis CEO</span><span>✦ Tech Innovator</span><span>✦ National Participant</span><span>✦ Leader</span>
+        </div>
+    </div>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header reveal-up"><span class="section-tag">Who Am I</span><h2 class="section-title">About <span class="gradient-text">Me</span></h2><div class="section-line"></div></div>
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <div class="image-frame">
+                         <img src="Pics\me rough.jpeg" alt="John V Joshy">
+                        </img>
+                        <div class="image-decoration"></div>
+                        <div class="image-glow"></div>
+                    </div>
+                    <div class="handwritten-note">"Dream big, work hard!" ✨</div>
+                </div>
+                <div class="about-text reveal-right">
+                    <h3>A Student. A Founder. A Dreamer.</h3>
+                    <p>I'm <strong>John V Joshy</strong>, a proud graduate of <strong>Holy Grace Academy, Mala</strong> (CBSE — Class of 2026). My journey through school has been far more than just textbooks and exams — it has been a story of innovation, competition, and building things that matter.</p>
+                    <p>From winning 1st place at the Global Digital Fest to founding my own startup <strong>Pyraxis</strong>, from competing in district rifle shooting & inter-school karate to earning certifications in AI/ML from <strong>IIT Madras</strong> and Leadership from <strong>CBSE</strong> — I believe in pushing boundaries and making every moment count.</p>
+                    <div class="about-info-grid">
+                        <div class="info-item"><i class="fas fa-graduation-cap"></i><div><strong>Education</strong><span>Class 10 & 12 (CBSE) — Holy Grace Academy, Mala</span></div></div>
+                        <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><strong>Location</strong><span>Ernakulam, Kerala, India</span></div></div>
+                        <div class="info-item"><i class="fas fa-heart"></i><div><strong>Passions</strong><span>Tech, Startups, AI/ML, Sports</span></div></div>
+                        <div class="info-item"><i class="fas fa-rocket"></i><div><strong>Startup</strong><span>Founder & CEO of Pyraxis</span></div></div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary magnetic"><span>Let's Connect</span><i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="wave-divider"><svg viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".15" fill="url(#wg)"/><path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".3" fill="url(#wg)"/><path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" fill="url(#wg)"/><defs><linearGradient id="wg" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#6c5ce7;stop-opacity:0.3"/><stop offset="100%" style="stop-color:#00cec9;stop-opacity:0.3"/></linearGradient></defs></svg></div>
+
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <div class="section-header reveal-up"><span class="section-tag">What I've Done</span><h2 class="section-title">My <span class="gradient-text">Achievements</span></h2><div class="section-line"></div></div>
+            <div class="achievements-grid">
+                <div class="achievement-card spotlight-card reveal-up" data-delay="0"><div class="spotlight"></div><div class="card-icon"><i class="fas fa-trophy"></i></div><div class="card-content"><h3 class="text-scramble">Global Digital Fest — 1st Place 🥇</h3><p>Won first place at the Global Digital Fest, competing against talented participants from around the world in digital innovation.</p></div><div class="card-tag">Digital Innovation</div></div>
+                <div class="achievement-card spotlight-card reveal-up" data-delay="100"><div class="spotlight"></div><div class="card-icon"><i class="fas fa-crosshairs"></i></div><div class="card-content"><h3 class="text-scramble">Thrissur District Rifle — 1st Place 🎯</h3><p>Secured first place in the Thrissur District Rifle Shooting Competition, demonstrating precision, focus, and nerves of steel.</p></div><div class="card-tag">Rifle Shooting</div></div>
+                <div class="achievement-card spotlight-card reveal-up" data-delay="200"><div class="spotlight"></div><div class="card-icon"><i class="fas fa-laptop-code"></i></div><div class="card-content"><h3 class="text-scramble">State Digital Fest — 3rd Place 🥉</h3><p>Earned third place at the State-level Digital Fest, showcasing digital skills and creative tech solutions at a competitive level.</p></div><div class="card-tag">Technology</div></div>
+                <div class="achievement-card spotlight-card reveal-up" data-delay="300"><div class="spotlight"></div><div class="card-icon"><i class="fas fa-hand-fist"></i></div><div class="card-content"><h3 class="text-scramble">Inter-School Karate — 3rd Place 🥋</h3><p>Won third place in the Inter-School Karate Competition, showing discipline, agility, and martial arts excellence.</p></div><div class="card-tag">Martial Arts</div></div>
+                <div class="achievement-card spotlight-card reveal-up" data-delay="400"><div class="spotlight"></div><div class="card-icon"><i class="fas fa-globe"></i></div><div class="card-content"><h3 class="text-scramble">National Digital Fest - 1st Place 🥇</h3><p>Selected to participate in the National Digital Fest, representing at the highest level of student digital innovation in India.</p></div><div class="card-tag">National Level</div></div>
+                <div class="achievement-card spotlight-card reveal-up" data-delay="500"><div class="spotlight"></div><div class="card-icon"><i class="fas fa-rocket"></i></div><div class="card-content"><h3 class="text-scramble">Founder of Pyraxis 🚀</h3><p>Founded Pyraxis — a startup driven by innovation and technology. Building solutions and leading a team while still in school.</p></div><div class="card-tag">Entrepreneurship</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header reveal-up"><span class="section-tag">Kind Words</span><h2 class="section-title">What People <span class="gradient-text">Say</span></h2><div class="section-line"></div></div>
+            <div class="testimonial-slider" id="testimonialSlider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card glass-card"><div class="quote-icon"><i class="fas fa-quote-left"></i></div><p>"John is one of the most dedicated students I've ever taught. His leadership skills are truly exceptional."</p><div class="testimonial-author"><div class="author-avatar"><i class="fas fa-chalkboard-teacher"></i></div><div><strong>Vandana</strong><span>Holy Grace Academy</span></div></div></div>
+                    <div class="testimonial-card glass-card"><div class="quote-icon"><i class="fas fa-quote-left"></i></div><p>"John has a rare ability to captivate any audience. He led our team to victory with grace and intelligence."</p><div class="testimonial-author"><div class="author-avatar"><i class="fas fa-gavel"></i></div><div><strong>Alan Betty</strong><span>CEO, Pyraxis</span></div></div></div>
+                    <div class="testimonial-card glass-card"><div class="quote-icon"><i class="fas fa-quote-left"></i></div><p>"John's community service work has touched so many lives. He goes above and beyond to help those in need."</p><div class="testimonial-author"><div class="author-avatar"><i class="fas fa-hand-holding-heart"></i></div><div><strong>Sister Lija Marya </strong><span></span></div></div></div>
+                    <div class="testimonial-card glass-card"><div class="quote-icon"><i class="fas fa-quote-left"></i></div><p>"The best captain our House  has ever had. He motivates everyone and leads by example on and off the field."</p><div class="testimonial-author"><div class="author-avatar"><i class="fas fa-futbol"></i></div><div><strong>Shilja</strong><span></span></div></div></div>
+                </div>
+                <div class="testimonial-controls"><button class="test-btn" id="testPrev"><i class="fas fa-chevron-left"></i></button><div class="test-dots" id="testDots"></div><button class="test-btn" id="testNext"><i class="fas fa-chevron-right"></i></button></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header reveal-up"><span class="section-tag">What I'm Good At</span><h2 class="section-title">My <span class="gradient-text">Skills</span></h2><div class="section-line"></div></div>
+            <div class="skills-wrapper">
+                <div class="skills-bars reveal-left">
+                    <div class="skill-item"><div class="skill-header"><span class="skill-name">Digital Innovation</span><span class="skill-percent">95%</span></div><div class="skill-bar"><div class="skill-fill" data-width="95"></div></div></div>
+                    <div class="skill-item"><div class="skill-header"><span class="skill-name">Leadership & Entrepreneurship</span><span class="skill-percent">92%</span></div><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
+                    <div class="skill-item"><div class="skill-header"><span class="skill-name">AI & Machine Learning</span><span class="skill-percent">80%</span></div><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+                    <div class="skill-item"><div class="skill-header"><span class="skill-name">Rifle Shooting & Precision</span><span class="skill-percent">90%</span></div><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+                    <div class="skill-item"><div class="skill-header"><span class="skill-name">Karate & Martial Arts</span><span class="skill-percent">85%</span></div><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+                    <div class="skill-item"><div class="skill-header"><span class="skill-name">Problem Solving</span><span class="skill-percent">88%</span></div><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+                </div>
+                <div class="skills-tags reveal-right">
+                    <h3>Core Strengths</h3>
+                    <div class="tag-cloud"><span class="tag">AI/ML</span><span class="tag">Leadership</span><span class="tag">Entrepreneurship</span><span class="tag">Startup Building</span><span class="tag">Rifle Shooting</span><span class="tag">Karate</span><span class="tag">Digital Innovation</span><span class="tag">Teamwork</span><span class="tag">Problem Solving</span><span class="tag">Technology</span><span class="tag">Public Speaking</span><span class="tag">Creative Design</span><span class="tag">Strategic Thinking</span><span class="tag">Adaptability</span><span class="tag">Pyraxis</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <div class="section-header reveal-up"><span class="section-tag">Credentials</span><h2 class="section-title">My <span class="gradient-text">Certifications</span></h2><div class="section-line"></div></div>
+            <div class="cert-grid">
+                <div class="cert-card glass-card reveal-up" data-delay="0">
+                    <div class="cert-icon"><i class="fas fa-brain"></i></div>
+                    <div class="cert-content">
+                        <h3>AI & Machine Learning</h3>
+                        <p class="cert-issuer"><i class="fas fa-university"></i> IIT Madras</p>
+                        <p>Comprehensive certification covering artificial intelligence and machine learning fundamentals from one of India's premier institutes.</p>
+                    </div>
+                    <div class="cert-badge">Verified ✓</div>
+                </div>
+                <div class="cert-card glass-card reveal-up" data-delay="150">
+                    <div class="cert-icon"><i class="fas fa-users-cog"></i></div>
+                    <div class="cert-content">
+                        <h3>Leadership</h3>
+                        <p class="cert-issuer"><i class="fas fa-building"></i> CBSE</p>
+                        <p>Leadership certification from CBSE, developing skills in team management, strategic thinking, and organizational leadership.</p>
+                    </div>
+                    <div class="cert-badge">Verified ✓</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="funfacts" class="funfacts">
+        <div class="container">
+            <div class="section-header reveal-up"><span class="section-tag">Get To Know Me</span><h2 class="section-title">Fun <span class="gradient-text">Facts</span></h2><div class="section-line"></div></div>
+            <div class="funfacts-grid">
+                <div class="funfact-card reveal-up" data-delay="0"><div class="funfact-front"><div class="funfact-emoji">⚽</div><h3>Favourite Sport</h3><p class="flip-hint">Hover to reveal</p></div><div class="funfact-back"><p>Riffle shooting is something I can do for hours and never get tired.</p></div></div>
+                <div class="funfact-card reveal-up" data-delay="100"><div class="funfact-front"><div class="funfact-emoji">📚</div><h3>Favourite Book</h3><p class="flip-hint">Hover to reveal</p></div><div class="funfact-back"><p>"Veronica Decides To Die " by Paulo Coelho — it taught me to just look at world differently.</p></div></div>
+                <div class="funfact-card reveal-up" data-delay="200"><div class="funfact-front"><div class="funfact-emoji">🎵</div><h3>Music Taste</h3><p class="flip-hint">Hover to reveal</p></div><div class="funfact-back"><p>I love everything from Indie Rock to Malayalam film songs. Music fuels my creativity!</p></div></div>
+                <div class="funfact-card reveal-up" data-delay="300"><div class="funfact-front"><div class="funfact-emoji">🌍</div><h3>Dream Destination</h3><p class="flip-hint">Hover to reveal</p></div><div class="funfact-back"><p>Switzerland! The mountains, the lakes, the chocolate — what's not to love?</p></div></div>
+                <div class="funfact-card reveal-up" data-delay="400"><div class="funfact-front"><div class="funfact-emoji">🎨</div><h3>Hidden Talent</h3><p class="flip-hint">Hover to reveal</p></div><div class="funfact-back"><p>I can connect and bring everyone together in a matter of minutes!</p></div></div>
+                <div class="funfact-card reveal-up" data-delay="500"><div class="funfact-front"><div class="funfact-emoji">🤫</div><h3>Secret</h3><p class="flip-hint">Hover to reveal</p></div><div class="funfact-back"><p>Can come up with creative solutions under pressure!</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <div class="section-header reveal-up"><span class="section-tag">My Path</span><h2 class="section-title">The <span class="gradient-text">Journey</span></h2><div class="section-line"></div></div>
+            <div class="timeline">
+                <div class="timeline-item reveal-left"><div class="timeline-dot"></div><div class="timeline-content glass-card"><span class="timeline-year">2026</span><h3>Class 12 — Graduation & Beyond 🎓</h3><p>Completed Class 12 (CBSE) from Holy Grace Academy, Mala. Founded startup Pyraxis. Participated in the National Digital Fest. Ready to take on the world!</p></div></div>
+                <div class="timeline-item reveal-right"><div class="timeline-dot"></div><div class="timeline-content glass-card"><span class="timeline-year">2025</span><h3>Year of Gold 🏆</h3><p>Won 1st place at the Global Digital Fest and 1st place at the Thrissur District Rifle Competition. Earned 3rd at State Digital Fest and Inter-School Karate. Certified in AI/ML from IIT Madras.</p></div></div>
+                <div class="timeline-item reveal-left"><div class="timeline-dot"></div><div class="timeline-content glass-card"><span class="timeline-year">2024</span><h3>Rising Innovator 🌟</h3><p>Started exploring AI & Machine Learning. Earned Leadership Certification from TCS. Began competing in digital fests and discovered a passion for entrepreneurship.</p></div></div>
+                <div class="timeline-item reveal-right"><div class="timeline-dot"></div><div class="timeline-content glass-card"><span class="timeline-year">2023</span><h3>Building the Foundation 🧭</h3><p>Completed Class 10 (CBSE) from Holy Grace Academy, Mala. Started karate and rifle shooting training. Discovered a love for technology and competition.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+<section id="gallery" class="gallery-section">
+    <div class="container">
+
+        <div class="section-header reveal-up">
+            <span class="section-tag">Captured Moments</span>
+            <h2 class="section-title">
+                Life <span class="gradient-text">Gallery</span>
+            </h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="gallery-grid reveal-up">
+
+            <!-- Digi Fest -->
+            <div class="gallery-item" data-label="🏆 Global Digital Fest — 1st Place">
+                <img src="Pics\global.jpeg" alt="Global Digital Fest">
+            </div>
+
+            <!-- Rifle -->
+            <div class="gallery-item gallery-item-tall" data-label="🎯State Digital Fest">
+                <img src="Pics\state.jpg" alt="State Digital Fest">
+            </div>
+            
+
+            <!-- Karate -->
+            <div class="gallery-item" data-label="National Digital Fest">
+                <img src="Pics\WhatsApp Image 2026-05-27 at 10.52.02 PM.jpeg" alt="National Digital Fest">
+            </div>
+            
+            <!-- School -->
+            <div class="gallery-item" data-label="🎓 Holy Grace Academy, Mala">
+                <img src="Pics\download.jpg" alt="Holy Grace Academy">
+            </div>
+
+            <!-- IIT Madras -->
+            <div class="gallery-item" data-label="🤖 House Captain">
+                <img src="Pics\cap.jpeg" alt="House Captain">
+            </div>
+
+        </div>
+
+        <p class="gallery-note reveal-up">
+            <i class="fas fa-camera"></i>
+            Your achievements and memories showcased here.
+        </p>
+
+    </div>
+</section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header reveal-up"><span class="section-tag">Say Hello</span><h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2><div class="section-line"></div></div>
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <h3>Let's Connect!</h3>
+                    <p>I'm always open to new opportunities, collaborations, and conversations. Feel free to reach out!</p>
+                    <div class="contact-cards">
+                        <div class="contact-card"><i class="fas fa-envelope"></i><div><strong>Email</strong><span>johnvjoshy@gmail.com</span></div></div>
+                        <div class="contact-card"><i class="fas fa-phone"></i><div><strong>Phone</strong><span>+91 8848901279</span></div></div>
+                        <div class="contact-card"><i class="fas fa-map-marker-alt"></i><div><strong>Location</strong><span>Ernakulam, Kerala, India</span></div></div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/mystic_moods_x?igsh=NWVrZ3dxcmszNDhz" class="social-link magnetic"><i class="fab fa-instagram"></i></a>
+                        <a href="https://in.linkedin.com/in/johnvjoshy" class="social-link magnetic"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link magnetic"><i class="fab fa-x-twitter"></i></a>
+                        <a href="https://github.com/MysticMoods" class="social-link magnetic"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal-right">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group"><input type="text" id="name" name="name" required placeholder=" "><label for="name">Your Name</label><span class="form-line"></span></div>
+                        <div class="form-group"><input type="email" id="email" name="email" required placeholder=" "><label for="email">Your Email</label><span class="form-line"></span></div>
+                        <div class="form-group"><input type="text" id="subject" name="subject" required placeholder=" "><label for="subject">Subject</label><span class="form-line"></span></div>
+                        <div class="form-group"><textarea id="message" name="message" rows="5" required placeholder=" "></textarea><label for="message">Your Message</label><span class="form-line"></span></div>
+                        <button type="submit" class="btn btn-primary btn-full magnetic"><span>Send Message</span><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo"><span class="logo-bracket">&lt;</span>JVJ<span class="logo-bracket">/&gt;</span></div>
+                <p>Designed & Built with <span class="heart-beat">❤️</span> by <strong>John V Joshy</strong></p>
+                <div class="footer-links"><a href="#hero">Home</a><a href="#about">About</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></div>
+                <p class="footer-copy">&copy; 2026 John V Joshy. All rights reserved.</p>
+                <p class="easter-egg-hint">💡 Try pressing ↑ ↑ ↓ ↓ ← → ← → for a surprise!</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+    <div class="emoji-rain" id="emojiRain"></div>
+    <script src="js/script.js"></script>
+</body>
+</html>
